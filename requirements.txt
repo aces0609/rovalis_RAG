@@ -1,0 +1,14 @@
+# PDF loading
+pypdf>=4.0.0
+
+# Embeddings (local, no API key needed)
+sentence-transformers>=2.2.0
+
+# Vector store
+chromadb>=0.4.0
+
+# LLM for answers (optional; set OPENAI_API_KEY)
+openai>=1.0.0
+
+# Utilities
+python-dotenv>=1.0.0
